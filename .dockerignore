@@ -1,0 +1,9 @@
+dist
+logs
+node_modules
+.github
+.husky
+.vscode
+.cursorrules
+.gitignore
+.git
